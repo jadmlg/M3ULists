@@ -14,7 +14,6 @@ http://190.61.43.124:45000/playlist.m3u
 http://190.61.43.117:45000/playlist.m3u
 http://190.61.43.121:45000/playlist.m3u
 http://181.78.74.226:45000/playlist.m3u
-http://181.78.73.153:8000/playlist.m3u
 http://181.78.121.15:8000/playlist.m3u
 http://181.79.91.230:45000/playlist.m3u
 http://181.79.91.233:45000/playlist.m3u
