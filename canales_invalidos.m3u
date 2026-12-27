@@ -2,44 +2,34 @@
 # FALLOS
 #EXTINF:-1,TELEVISA 1
 http://181.78.8.199:8000/play/a0ak/index.m3u8
+#EXTINF:-1,TLC
+http://181.78.8.199:8000/play/a0ch/index.m3u8
+#EXTINF:-1,CANAL  19 (TELEVISION CHICHICASTECA)
+http://45.5.118.152:8000/play/a00z/index.m3u8
+#EXTINF:-1,CANAL 117 ROCK TV
+http://45.5.118.152:8000/play/a03h/index.m3u8
 #EXTINF:-1,CANAL 118 MUSICA RADIO EN LINEA
 http://45.5.118.152:8000/play/a083/index.m3u8
-#EXTINF:-1,CANAL 17 TELEVISION CHICHICASTECA
-http://45.5.118.152:8000/play/a0cd/index.m3u8
-#EXTINF:-1,CANAL 36 (TELEVISION CHICHICASTECA)
-http://45.5.118.152:8000/play/a08d/index.m3u8
-#EXTINF:-1,CANAL 38 (TELEVISION CHICHICASTECA)
-http://45.5.118.152:8000/play/a06r/index.m3u8
-#EXTINF:-1,CANAL 39 (TELEVISION CHICHICASTECA)
-http://45.5.118.152:8000/play/a077/index.m3u8
-#EXTINF:-1,CANAL 44 (TELEVISION CHICHICASTECA)
-http://45.5.118.152:8000/play/a01o/index.m3u8
-#EXTINF:-1,CANAL 45 (TELEVISION CHICHICASTECA)
-http://45.5.118.152:8000/play/a06k/index.m3u8
-#EXTINF:-1,CANAL 48 (TELEVISION CHICHICASTECA)
-http://45.5.118.152:8000/play/a041/index.m3u8
+#EXTINF:-1,CANAL 32 (TELEVISION CHICHICASTECA)
+http://45.5.118.152:8000/play/a08b/index.m3u8
+#EXTINF:-1,CANAL 55 PANA TV
+http://45.5.118.152:8000/play/a0c2/index.m3u8
+#EXTINF:-1,CANAL 57 (TELEVISION CHICHICASTECA)
+http://45.5.118.152:8000/play/a08i/index.m3u8
 #EXTINF:-1,CANAL 75 (TELEVISION CHICHICASTECA)
 http://45.5.118.152:8000/play/a08j/index.m3u8
-#EXTINF:-1,CANAL 8 (TELEVISION CHICHICASTECA)
-http://45.5.118.152:8000/play/a06m/index.m3u8
-#EXTINF:-1,CANAL 86 (TELEVISION CHICHICASTECA)
-http://45.5.118.152:8000/play/a08c/index.m3u8
-#EXTINF:-1,CANAL 87 (TELEVISION CHICHICASTECA)
-http://45.5.118.152:8000/play/a085/index.m3u8
+#EXTINF:-1,canal 10 (TELEVISION CHICHICASTECA)
+http://45.5.118.152:8000/play/a06p/index.m3u8
+#EXTINF:-1,Caracol HD
+http://45.186.254.75:8000/play/a020/index.m3u8
 #EXTINF:-1,FMH FAMILY
 http://45.186.254.75:8000/play/a07l/index.m3u8
 #EXTINF:-1,FMH KIDS
 http://45.186.254.75:8000/play/a07k/index.m3u8
-#EXTINF:-1,FMH MOVIES
-http://45.186.254.75:8000/play/a07j/index.m3u8
 #EXTINF:-1,FMH REWIND
 http://45.186.254.75:8000/play/a07p/index.m3u8
 #EXTINF:-1,STAR TVE
 http://45.186.254.75:8000/play/a097/index.m3u8
-#EXTINF:-1,TV SALSA MUSIC
-http://45.186.254.75:8000/play/a04k/index.m3u8
-#EXTINF:-1,0007 CITY TV
-http://190.60.32.186:1010/play/a00i/index.m3u8
 #EXTINF:-1,0021 SPACE HD
 http://190.60.32.186:1010/play/a01l/index.m3u8
 #EXTINF:-1,0050 LOLLY KIDS HD
@@ -72,8 +62,6 @@ http://190.61.43.126:45000/play/a023/index.m3u8
 http://190.61.43.126:45000/play/a05y/index.m3u8
 #EXTINF:-1,HBO XTREME SD
 http://190.61.43.126:45000/play/a05u/index.m3u8
-#EXTINF:-1,USA SD
-http://190.61.43.126:45000/play/a08t/index.m3u8
 #EXTINF:-1,Universal Cinema SD
 http://190.61.43.126:45000/play/a05x/index.m3u8
 #EXTINF:-1,Universal Comedy SD
@@ -96,8 +84,6 @@ http://190.61.43.124:45000/play/a023/index.m3u8
 http://190.61.43.124:45000/play/a05y/index.m3u8
 #EXTINF:-1,HBO XTREME SD
 http://190.61.43.124:45000/play/a05u/index.m3u8
-#EXTINF:-1,USA SD
-http://190.61.43.124:45000/play/a08t/index.m3u8
 #EXTINF:-1,Universal Cinema SD
 http://190.61.43.124:45000/play/a05x/index.m3u8
 #EXTINF:-1,Universal Comedy SD
@@ -120,8 +106,6 @@ http://190.61.43.117:45000/play/a023/index.m3u8
 http://190.61.43.117:45000/play/a05y/index.m3u8
 #EXTINF:-1,HBO XTREME SD
 http://190.61.43.117:45000/play/a05u/index.m3u8
-#EXTINF:-1,USA SD
-http://190.61.43.117:45000/play/a08t/index.m3u8
 #EXTINF:-1,Universal Cinema SD
 http://190.61.43.117:45000/play/a05x/index.m3u8
 #EXTINF:-1,Universal Comedy SD
@@ -144,8 +128,6 @@ http://190.61.43.121:45000/play/a023/index.m3u8
 http://190.61.43.121:45000/play/a05y/index.m3u8
 #EXTINF:-1,HBO XTREME SD
 http://190.61.43.121:45000/play/a05u/index.m3u8
-#EXTINF:-1,USA SD
-http://190.61.43.121:45000/play/a08t/index.m3u8
 #EXTINF:-1,Universal Cinema SD
 http://190.61.43.121:45000/play/a05x/index.m3u8
 #EXTINF:-1,Universal Comedy SD
@@ -168,8 +150,6 @@ http://181.79.91.230:45000/play/a023/index.m3u8
 http://181.79.91.230:45000/play/a05y/index.m3u8
 #EXTINF:-1,HBO XTREME SD
 http://181.79.91.230:45000/play/a05u/index.m3u8
-#EXTINF:-1,USA SD
-http://181.79.91.230:45000/play/a08t/index.m3u8
 #EXTINF:-1,Universal Cinema SD
 http://181.79.91.230:45000/play/a05x/index.m3u8
 #EXTINF:-1,Universal Comedy SD
@@ -192,8 +172,6 @@ http://181.79.91.233:45000/play/a023/index.m3u8
 http://181.79.91.233:45000/play/a05y/index.m3u8
 #EXTINF:-1,HBO XTREME SD
 http://181.79.91.233:45000/play/a05u/index.m3u8
-#EXTINF:-1,USA SD
-http://181.79.91.233:45000/play/a08t/index.m3u8
 #EXTINF:-1,Universal Cinema SD
 http://181.79.91.233:45000/play/a05x/index.m3u8
 #EXTINF:-1,Universal Comedy SD
@@ -206,10 +184,8 @@ http://38.224.22.255:8000/play/a02t/index.m3u8
 http://38.224.22.255:8000/play/a0bl/index.m3u8
 #EXTINF:-1,Cartoonito
 http://38.224.22.255:8000/play/a0ck/index.m3u8
-#EXTINF:-1,ESPN
-http://38.224.22.255:8000/play/a0bv/index.m3u8
-#EXTINF:-1,ESPN
-http://38.224.22.255:8000/play/a0d7/index.m3u8
+#EXTINF:-1,Cinecanal
+http://38.224.22.255:8000/play/a0al/index.m3u8
 #EXTINF:-1,Estrella TV
 http://38.224.22.255:8000/play/a011/index.m3u8
 #EXTINF:-1,HBO
@@ -218,6 +194,8 @@ http://38.224.22.255:8000/play/a0bb/index.m3u8
 http://38.224.22.255:8000/play/a0as/index.m3u8
 #EXTINF:-1,La Red
 http://38.224.22.255:8000/play/a0bm/index.m3u8
+#EXTINF:-1,OPA
+http://38.224.22.255:8000/play/a07h/index.m3u8
 #EXTINF:-1,Space HD
 http://38.224.22.255:8000/play/a0ay/index.m3u8
 #EXTINF:-1,TNT SPORTS
